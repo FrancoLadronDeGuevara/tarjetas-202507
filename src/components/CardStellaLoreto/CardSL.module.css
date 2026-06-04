@@ -1,0 +1,49 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border: 2px solid #b18cff;
+    border-radius: 1rem;
+    padding: 1rem;
+    width: 20rem;
+    box-shadow: 0 0 10px #b18cff;
+}
+.card:hover {
+    transform: scale(1.03);
+}
+
+.img {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b18cff;
+    transition: transform 0.8s ease;
+}
+
+.img:hover {
+    transform: rotate(80deg) scale(1.1);
+}
+
+.name {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #7a4cc9;
+    text-shadow: 0 0 10px #d6c2ff;
+}
+
+.job {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #4a356d;
+}
+
+.description {
+    color: #4a356d;
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
+}
+
