@@ -1,5 +1,7 @@
-import CardFG from "./components/CardFrancoGuevara/CardFG";
+import CardFG from "./components/CardFrancoGuevara/CardFG"; 
 import CardSL from "./components/CardStellaLoreto/CardSL";
+import CardPrueba from "./components/CardPrueba/CardPrueba";
+
 function App() {
   return (
     <>
@@ -7,7 +9,8 @@ function App() {
       <main className="main-container">
         <CardFG />
         <CardSL />
-      </main>
+        <CardPrueba />
+     </main>
     </>
   );
 }
