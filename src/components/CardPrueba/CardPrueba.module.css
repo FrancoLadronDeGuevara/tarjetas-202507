@@ -1,0 +1,53 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border: 2px solid #940840;
+  border-radius: 1rem;
+  padding: 1rem;
+  width: 20rem;
+  box-shadow: 0 0 10px #940840;
+  animation: border-color 1s linear infinite;
+}
+
+.img {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #940840;
+}
+
+.name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #089494;
+  text-shadow: 0 0 10px #940840;
+}
+
+.job {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #0c0050;
+  text-shadow: 0 0 10px #940840;
+}
+
+.description {
+  color: #0c0050;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+@keyframes border-color {
+  0% {
+    border-color: #f40c9f;
+  }
+  50% {
+    border-color: #310212;
+  }
+  100% {
+    border-color: #f40c9f;
+  }
+}
