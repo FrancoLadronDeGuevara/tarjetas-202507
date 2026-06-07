@@ -8,9 +8,9 @@ function App() {
       <h1 className="title">Frontend-202507</h1>
       <main className="main-container">
         <CardFG />
-        <CardSL />
         <CardPrueba />
-     </main>
+        <CardSL />
+      </main>
     </>
   );
 }
